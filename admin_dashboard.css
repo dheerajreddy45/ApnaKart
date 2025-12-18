@@ -1,0 +1,114 @@
+/* General Body and Layout */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ecf0f1; /* Light gray background */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Start content flush left */
+    padding: 30px;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Main Heading (Welcome Message) */
+h2 {
+    color: #2c3e50; /* Dark blue/gray */
+    margin-bottom: 30px;
+    font-size: 2.2em;
+    font-weight: 700;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #3498db;
+    width: 100%;
+    max-width: 300px;
+}
+
+/* Flash Messages Styling (Success) */
+p[style="color:green;"] {
+    background-color: #d4edda;
+    color: #155724 !important;
+    border: 1px solid #c3e6cb;
+    padding: 10px 20px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+    font-weight: 500;
+    text-align: center;
+    width: 100%;
+    max-width: 300px; /* Align with the heading width */
+    box-sizing: border-box;
+}
+
+/* Button Styling */
+button {
+    background: none;
+    border: none;
+    padding: 0;
+    margin-bottom: 15px; /* Spacing between buttons */
+    width: 100%;
+    max-width: 250px; /* Uniform width for all buttons */
+    text-align: left;
+    transition: transform 0.1s;
+}
+
+button a {
+    display: block;
+    text-decoration: none;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 6px;
+    font-size: 1.05em;
+    font-weight: 600;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+
+/* Specific Button Colors */
+
+/* 1. Add Product (Primary Action) */
+button:nth-of-type(1) a {
+    background-color: #27ae60; /* Green */
+}
+button:nth-of-type(1):hover a {
+    background-color: #2ecc71;
+    box-shadow: 0 4px 8px rgba(39, 174, 96, 0.3);
+}
+
+/* 2. View All Products (Secondary Action) */
+button:nth-of-type(2) a {
+    background-color: #3498db; /* Blue */
+}
+button:nth-of-type(2):hover a {
+    background-color: #2980b9;
+    box-shadow: 0 4px 8px rgba(52, 152, 219, 0.3);
+}
+
+/* 3. My Profile (Tertiary/Info Action) */
+button:nth-of-type(3) a {
+    background-color: #95a5a6; /* Gray/Muted */
+}
+button:nth-of-type(3):hover a {
+    background-color: #7f8c8d;
+    box-shadow: 0 4px 8px rgba(149, 165, 166, 0.3);
+}
+
+/* 4. Logout (Danger/Exit Action) */
+button:nth-of-type(4) a {
+    background-color: #e74c3c; /* Red */
+    margin-top: 25px; /* Extra space above logout */
+}
+button:nth-of-type(4):hover a {
+    background-color: #c0392b;
+    box-shadow: 0 4px 8px rgba(231, 76, 60, 0.3);
+}
+
+/* Active state for button press */
+button:active {
+    transform: translateY(2px);
+}
+
+/* Dashboard Description Paragraph */
+body > p {
+    color: #7f8c8d;
+    font-style: italic;
+    margin-top: 30px;
+    font-size: 0.9em;
+}

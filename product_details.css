@@ -1,0 +1,125 @@
+/* --- General Body and Layout --- */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f7f9fc; /* Light, soft background */
+    padding: 20px;
+    margin: 0;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* --- Product Container (to hold the main content centrally) --- */
+.product-detail-container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    max-width: 800px;
+    width: 90%;
+    box-sizing: border-box;
+}
+
+/* --- Heading --- */
+h2 {
+    color: #2c3e50;
+    margin-bottom: 25px;
+    font-size: 2.2em;
+    font-weight: 700;
+    border-bottom: 3px solid #007bff; /* Primary blue underline */
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+/* --- Flash Messages Styling (Success) --- */
+p[style="color:green;"] {
+    background-color: #d4edda;
+    color: #155724 !important;
+    border: 1px solid #c3e6cb;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    font-weight: 500;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* --- Product Image --- */
+img {
+    display: block;
+    margin: 15px auto 30px auto;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* --- Product Information (Description, Category, Price) --- */
+p {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+    line-height: 1.5;
+    background-color: #f9f9f9;
+    padding: 12px;
+    border-left: 4px solid #007bff; /* Blue accent bar */
+    border-radius: 4px;
+}
+
+p strong {
+    color: #2c3e50;
+    font-weight: 600;
+    display: inline-block;
+    min-width: 100px; /* Helps align the text */
+}
+
+/* --- Price Specific Styling --- */
+p:last-of-type {
+    font-size: 1.3em;
+    font-weight: 700;
+    color: #28a745; /* Green for price */
+    border-left-color: #28a745;
+    background-color: #e6ffed;
+}
+
+/* --- Add to Cart Button (Overriding inline styles) --- */
+button[onclick*="addToCart"] {
+    padding: 12px 25px !important;
+    background-color: #ff6f00 !important; /* Prominent orange/amber color */
+    color: white !important;
+    border: none !important;
+    border-radius: 6px !important;
+    cursor: pointer !important;
+    font-size: 1.1em;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: background-color 0.3s, transform 0.1s;
+    box-shadow: 0 4px 8px rgba(255, 111, 0, 0.3);
+}
+
+button[onclick*="addToCart"]:hover {
+    background-color: #e65100 !important;
+    transform: translateY(-1px);
+}
+
+/* --- Back to Products Link --- */
+a[href="/user/products"] {
+    display: block;
+    margin-top: 30px;
+    color: #6c757d;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 10px 15px;
+    border: 1px solid #adb5bd;
+    border-radius: 4px;
+    transition: background-color 0.3s, color 0.3s;
+    width: fit-content;
+}
+
+a[href="/user/products"]:hover {
+    background-color: #e9ecef;
+    color: #495057;
+}

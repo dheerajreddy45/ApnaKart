@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="{{url_for('static', filename='css/admin_dashboard.css')}}">
+</head>
+<body>
+<!-- Flash messages -->
+{% with messages = get_flashed_messages(with_categories=true) %}
+  {% for category, message in messages %}
+    <p style="color:green;">{{ message }}</p>
+  {% endfor %}
+{% endwith %}
+
+<h2>Welcome, {{ admin_name }}</h2>
+<!-- Add product Button -->
+<button><a href="/admin/add-item">Add Product</a></button>
+<br> <br>
+<!-- Add product Button -->
+<button><a href="/admin/item-list">View All Products</a></button>
+<br> <br>
+<!-- Update profile Button -->
+<button><a href="/admin/profile">My Profile</a></button>
+<br> <br>
+<!-- Logout Button -->
+<button><a href="/admin-logout">Logout</a></button>
+
+<p>This is your admin dashboard.</p>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,240 @@
+
+/* --- General Body and Layout --- */
+body {
+    font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f9; /* Light, modern background */
+    padding: 20px 40px;
+    margin: 0;
+    color: #333;
+    /* Optional: Center content on very wide screens */
+    /* max-width: 1400px; margin: 0 auto; */
+}
+
+/* --- Headings --- */
+h2 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+    font-size: 2em;
+    font-weight: 600;
+}
+
+/* --- Flash Messages Styling (Success) --- */
+p[style="color:green;"] {
+    background-color: #d4edda;
+    color: #155724 !important;
+    border: 1px solid #c3e6cb;
+    padding: 10px 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    font-weight: 500;
+    text-align: center;
+}
+
+/* --- Top Navigation --- */
+.top-nav {
+    display: flex;
+    justify-content: flex-end; /* Align links to the right */
+    align-items: center;
+    padding: 10px 0;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.top-nav a {
+    margin-left: 25px; /* Spacing between links */
+    font-size: 1.05em;
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.top-nav a:hover {
+    color: #0056b3;
+}
+
+/* Cart Count Badge */
+#cart-count {
+    background-color: #ff6f00; /* Orange badge */
+    color: white;
+    border-radius: 50%;
+    padding: 3px 8px;
+    font-size: 0.85em;
+    font-weight: bold;
+    margin-left: 5px;
+    vertical-align: top;
+    line-height: 1;
+}
+
+/* --- Separator --- */
+hr {
+    border: 0;
+    height: 1px;
+    background: #e0e0e0;
+    margin: 20px 0;
+}
+
+/* --- Search and Filter Forms --- */
+form {
+    display: inline-block;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    vertical-align: top; /* Align forms with each other */
+}
+
+input[type="text"],
+select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-right: 8px;
+    font-size: 15px;
+    width: 200px;
+}
+
+form button[type="submit"] {
+    padding: 10px 15px;
+    background-color: #6c757d; /* Neutral gray for search/filter */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s;
+}
+
+form button[type="submit"]:hover {
+    background-color: #5a6268;
+}
+
+
+/* --- Product Grid Container --- */
+.product-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px; /* Increased gap for visual space */
+    justify-content: flex-start; /* Start items from the left */
+    margin-top: 20px;
+}
+
+/* --- Product Card --- */
+.product-card {
+    /* Calculated width to allow 4 cards per row on large screen, 
+       while allowing wrap on smaller screens. */
+    flex: 0 0 calc(25% - 30px); 
+    min-width: 200px; 
+
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    text-align: center;
+    background-color: #fff;
+    transition: all 0.3s ease;
+}
+
+.product-card:hover {
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    transform: translateY(-5px); /* More noticeable lift */
+    border-color: #007bff; /* Highlight border on hover */
+}
+
+.product-card img {
+    width: 100%; /* Image fits card width */
+    max-height: 150px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+
+.product-card h3 {
+    margin: 5px 0;
+    font-size: 1.2em;
+    color: #2c3e50;
+    height: 40px; /* Fixed height for name to prevent layout shift */
+    overflow: hidden;
+}
+
+.product-card p {
+    margin: 5px 0;
+    font-size: 0.9em;
+    color: #6c757d; /* Muted color for category */
+}
+
+/* Price Styling */
+.product-card p strong {
+    font-size: 1.3em;
+    color: #28a745; /* Green for price */
+    font-weight: 700;
+    display: block;
+    margin: 10px 0;
+}
+
+/* --- Action Links --- */
+.product-card a {
+    display: block;
+    width: calc(100% - 20px); /* Fill the width of the card */
+    padding: 10px;
+    border-radius: 6px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1em;
+    margin: 8px auto 0 auto;
+    transition: background-color 0.2s;
+}
+
+/* Add to Cart Button */
+.product-card strong a:first-of-type {
+    background-color: #ff6f00; /* Orange for direct purchase */
+    margin-top: 15px;
+}
+.product-card strong a:first-of-type:hover {
+    background-color: #e65100;
+}
+
+/* View Details Button */
+.product-card a:last-of-type {
+    background-color: #007bff; /* Blue for secondary action */
+}
+.product-card a:last-of-type:hover {
+    background-color: #0056b3;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 1200px) {
+    .product-card {
+        flex: 0 0 calc(33.33% - 30px); /* 3 items per row */
+    }
+}
+
+@media (max-width: 800px) {
+    .product-card {
+        flex: 0 0 calc(50% - 30px); /* 2 items per row */
+    }
+    body {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 500px) {
+    .product-card {
+        flex: 0 0 100%; /* 1 item per row */
+        margin: 0 auto 20px auto;
+    }
+    .top-nav {
+        justify-content: space-around;
+    }
+    .top-nav a {
+        margin-left: 0;
+    }
+    form {
+        display: block;
+        margin-right: 0;
+        margin-bottom: 15px;
+        width: 100%;
+    }
+    input[type="text"], select {
+        width: calc(100% - 100px); /* Adjust width for small screen */
+    }
+}

@@ -1,0 +1,69 @@
+/* General Body and Layout */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #f8f9fa; /* Very light gray background */
+    padding: 30px;
+    max-width: 700px; /* Constrain content width for focus */
+    margin: 0 auto; /* Center the container */
+    color: #343a40;
+    line-height: 1.6;
+}
+
+/* Heading */
+h2 {
+    color: #007bff; /* Primary admin color (Blue) */
+    margin-bottom: 30px;
+    font-size: 2.2em;
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 10px;
+    text-align: center;
+}
+
+/* Product Image Styling */
+img {
+    display: block;
+    margin: 0 auto 30px auto; /* Center image and add space below */
+    border: 5px solid #ffffff; /* White border */
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* Detail Paragraph Styling */
+p {
+    background-color: #ffffff; /* White background for each detail row */
+    padding: 15px;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    border-left: 5px solid #17a2b8; /* Cyan accent bar */
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+    font-size: 1.1em;
+}
+
+/* Strong Tag (Labels) Styling */
+p strong {
+    font-weight: 700;
+    color: #212529; /* Darker text for labels */
+    display: inline-block;
+    width: 120px; /* Aligns the data points nicely */
+}
+
+/* Back Link Styling */
+a {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 10px 15px;
+    color: #ffffff;
+    background-color: #6c757d; /* Muted gray for navigation */
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+    font-weight: 500;
+}
+
+a:hover {
+    background-color: #5a6268;
+    text-decoration: none;
+}

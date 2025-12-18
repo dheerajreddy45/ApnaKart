@@ -1,0 +1,136 @@
+/* General Body and Layout */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eef1f5; /* Light, calming background */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    margin: 0;
+    min-height: 100vh;
+}
+
+/* Main Heading */
+h2 {
+    color: #2c3e50;
+    margin-bottom: 25px;
+    font-size: 2.2em;
+    font-weight: 700;
+    border-bottom: 4px solid #3498db; /* Contrasting blue underline */
+    padding-bottom: 5px;
+}
+
+/* Flash Messages Styling */
+p[style="color:green;"] { /* Targets the success flash message */
+    background-color: #d4edda;
+    color: #155724 !important;
+    border: 1px solid #c3e6cb;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+    width: 100%;
+    max-width: 500px;
+    box-sizing: border-box;
+}
+
+/* Form Container */
+form {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px; /* Set a comfortable width for the input form */
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #34495e;
+    font-weight: 600;
+    font-size: 1.1em;
+}
+
+/* Input Fields and Textarea */
+input[type="text"],
+input[type="number"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #bdc3c7;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+textarea {
+    resize: vertical; /* Allow vertical resizing only */
+    min-height: 100px;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+textarea:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.3);
+}
+
+/* File Input (Image) Styling - standardizing its appearance */
+input[type="file"] {
+    width: 100%;
+    padding: 10px 0;
+    margin-bottom: 20px;
+}
+
+/* Submit Button */
+button[type="submit"] {
+    width: 100%;
+    background-color: #2ecc71; /* Green for 'Add' action */
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.1s;
+    margin-top: 15px;
+}
+
+button[type="submit"]:hover {
+    background-color: #27ae60;
+}
+
+button[type="submit"]:active {
+    transform: translateY(1px);
+}
+
+/* Back Button Styling */
+/* Targets the standalone button outside the form */
+body > button {
+    background-color: #95a5a6; /* Neutral gray color */
+    border: none;
+    border-radius: 6px;
+    padding: 0;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+body > button a {
+    color: white;
+    text-decoration: none;
+    font-size: 1em;
+    font-weight: 500;
+    display: block; /* Make the link fill the button area */
+    padding: 10px 20px;
+}
+
+body > button:hover {
+    background-color: #7f8c8d;
+}
